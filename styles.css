@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5b5;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0d6efd;
+    color:rgb(255, 255, 255);
+    padding:1rem 2rem;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:lcenter;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:1rem;
+}
+
+#about{
+    padding:2rem;
+
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+
+#about img{
+    width:200px;
+    border-radius:70%;
+    padding: 30px;
+    margin-right: 30px;
+}
+
+#projects{
+    padding:2rem;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1rem;
+}
+
+.card{
+    background:white;
+    padding:1rem;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+#contact{
+    padding:2rem;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    margin-bottom:1rem;
+}
+
+input,
+textarea{
+    padding:0.8rem;
+}
+
+button{
+    padding:0.8rem;
+    border:none;
+    background:#0d6dfdb6;
+    color:white;
+    cursor:pointer;
+    width: 75px;
+    
+}
+
+
+footer{
+    background:#222222dd;
+    color:white;
+    text-align:center;
+    padding:1rem;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    #about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+}
