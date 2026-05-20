@@ -1,31 +1,20 @@
-# Haji Abdulla Personal Portfolio
+# Personal Portfolio Website
 
-This is a personal portfolio website built using HTML5 and CSS3.  
-It showcases my skills, projects, and contact information as a web development student.
+This is my personal portfolio website built using HTML5 and CSS3.
 
-## 🌐 Live Website
-
-https://hajjiabdalla.github.io/portfolio/
-Features
+## Features
 
 - Responsive design
 - About section
-- Projects showcase
+- Projects section
 - Contact form
-- Clean modern UI
 
-Built With
+## Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript (basic interactivity)
+- GitHub Pages
 
-Author
+## Live Website
 
-**Haji Abdulla**
-
-- Email: hajiabdulla@gmail.com
-
-
----
-© 2026 Haji Abdulla. All rights reserved.
+https://harithnassor209-cyber.github.io/portfolio/

@@ -6,19 +6,19 @@
 
 body{
     font-family:Arial, sans-serif;
-    background:#f5f5f5b5;
+    background:#f5f5f5;
     color:#333;
     line-height:1.6;
 }
 
 header{
-    background:#f8a603e7;
-    color:rgb(255, 255, 255);
+    background:#0d6efd;
+    color:white;
     padding:1rem 2rem;
 
     display:flex;
     justify-content:space-between;
-    align-items:lcenter;
+    align-items:center;
 }
 
 nav a{
@@ -26,6 +26,7 @@ nav a{
     text-decoration:none;
     margin-left:1rem;
 }
+
 
 #about{
     padding:2rem;
@@ -37,10 +38,9 @@ nav a{
 
 #about img{
     width:200px;
-    border-radius:70%;
-    padding: 30px;
-    margin-right: 30px;
+    border-radius:50%;
 }
+
 
 #projects{
     padding:2rem;
@@ -58,6 +58,7 @@ nav a{
     border-radius:10px;
     box-shadow:0 2px 5px rgba(0,0,0,0.1);
 }
+
 
 #contact{
     padding:2rem;
@@ -78,20 +79,19 @@ textarea{
 button{
     padding:0.8rem;
     border:none;
-    background:#0d6dfdb6;
+    background:#0d6efd;
     color:white;
     cursor:pointer;
-    width: 75px;
-    
 }
 
 
 footer{
-    background:#222222dd;
+    background:#222;
     color:white;
     text-align:center;
     padding:1rem;
 }
+
 
 @media(max-width:768px){
 
